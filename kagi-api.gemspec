@@ -28,7 +28,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency "containable", "~> 3.0"
   spec.add_dependency "dry-monads", "~> 1.11"
   spec.add_dependency "http", "~> 6.0"
-  spec.add_dependency "infusible", "~> 5.0"
+  spec.add_dependency "infusible", "~> 6.0"
   spec.add_dependency "initable", "~> 1.0"
   spec.add_dependency "inspectable", "~> 1.0"
   spec.add_dependency "pipeable", "~> 2.4"
